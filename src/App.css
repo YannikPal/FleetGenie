@@ -1,0 +1,161 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.app {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.main-page {
+  width: 900px;
+  margin: 40px auto;
+}
+
+.card-vehicle {
+  border: 1px solid #eaeaea;
+  width: 400px;
+  border-radius: 5px;
+  box-shadow: 0px 0px 2px rgba(0, 0, 0, 0.7);
+  margin: 10px 0;
+}
+
+.card-vehicle > div {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+}
+
+.fa-car-side {
+  color: silver;
+}
+
+.fleet-overview {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+
+.total-cars {
+  border-left: 5px solid #6c757d;
+}
+
+.total-cars-text {
+  color: #6c757d;
+}
+
+.available-cars {
+  border-left: 5px solid #28a745;
+}
+
+.available-cars-text {
+  color: #28a745;
+}
+
+.fa-circle-check {
+  color: #28a745;
+}
+
+.in_use-cars_border {
+  border-left: 5px solid #08519c;
+}
+
+.in_use-cars-text {
+  color: #08519c;
+}
+
+.fa-key {
+  color: #08519c;
+}
+
+.in-use-title {
+  color: #08519c;
+}
+
+.available-title {
+  color: #28a745;
+}
+
+.maintenance-cars {
+  border-left: 5px solid #e0a800;
+}
+
+.maintenance-title {
+  color: #e0a800;
+}
+
+.maintenance-title-text {
+  color: #e0a800;
+}
+
+.fa-wrench {
+  color: #e0a800;
+}
+
+.fleet-inventory {
+  font-weight: bold !important;
+  margin-top: 10px;
+}
+
+.maintenance-status {
+  display: inline-block;
+  background: #e0a800;
+  color: #fff;
+  padding: 7px;
+  border-radius: 5px;
+  width: 120px;
+  letter-spacing: 1px;
+}
+
+.available-status {
+  display: inline-block;
+  background: #28a745;
+  color: #fff;
+  padding: 7px;
+  border-radius: 5px;
+  width: 120px;
+  letter-spacing: 1px;
+}
+
+.in_use-status {
+  display: inline-block;
+  background: #08519c;
+  color: #fff;
+  padding: 7px;
+  border-radius: 5px;
+  width: 120px;
+}
+
+.table .status-column {
+  padding-left: 120px;
+}
+
+.fleet-add {
+  border-bottom: 4px solid #333 !important;
+}
+
+.form-group > label {
+  font-weight: bold;
+  text-transform: capitalize;
+}
+
+.card-footer {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.fa-pen-to-square:hover {
+  cursor: pointer;
+}
+.fa-trash-can:hover {
+  cursor: pointer;
+}
+
+.login-container {
+  width: 500px;
+  padding: 30px;
+  margin: 10px auto;
+}
